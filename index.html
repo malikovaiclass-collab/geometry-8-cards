@@ -1,0 +1,1022 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Карточки к зачету по геометрии-8. 1 полугодие</title>
+<style type="text/css">
+.cards-row .flashcard .flashcard-inner .card-face.card-back div .card-text p {
+	text-align: left;
+}
+</style>
+</head>
+
+<body>
+<style>
+  .cards-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+	align-items: stretch; /* Выравнивает высоту левой и правой карточек */
+  }
+
+  .flashcard {
+    perspective: 1200px;
+    cursor: pointer;
+    user-select: none;
+	display: flex; /* Позволяет внутреннему блоку растянуться на всю высоту ячейки */
+  }
+
+  .flashcard-inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    transition: transform 0.6s cubic-bezier(0.34, 1.36, 0.64, 1);
+    transform-style: preserve-3d;
+	height: 100%; /* Растягивается по самой высокой карточке в ряду */
+  }
+
+  .flashcard.is-flipped .flashcard-inner {
+    transform: rotateY(180deg);
+  }
+
+  .card-face {
+    grid-area: 1 / 1;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 260px;
+	justify-content: space-between; /* Нижняя подсказка всегда на одном уровне */
+  }
+
+  .card-front {
+    border-top: 5px solid #6366f1;
+  }
+
+  .card-back {
+    transform: rotateY(180deg);
+    border-top: 5px solid #10b981;
+    background: #f8fafc;
+  }
+
+  .card-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 4px 6px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+  }
+
+  .badge-q { background: #eef2ff; color: #4f46e5; }
+  .badge-a { background: #ecfdf5; color: #047857; }
+
+  .card-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 12px 0;
+  }
+
+  .card-text {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #334155;
+  }
+
+  .card-hint {
+    margin-top: 6px;
+    padding-top: 4px;
+    border-top: 1px dashed #e2e8f0;
+    font-size: 12px;
+    color: #64748b;
+    text-align: center;
+  }
+
+  @media (max-width: 680px) {
+    .cards-row {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<div class="cards-row">
+  
+  <!-- КАРТОЧКА 1 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 1</span>
+          <h3 class="card-title">1. ПАРАЛЛЕЛОГРАММ</h3>
+
+        Определение параллелограмма. Четыре свойства: сторон, углов, диагоналей и симметрии.        </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 1. <br />
+          Параллелограмм. 
+          Определение и свойства</span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td><p><strong>Определение.</strong> Четырёхугольник, у которого противоположные стороны попарно параллельны.</p>
+                  <p align="center"><strong>Свойства</strong></p>
+                    <strong>1. </strong>Противоположные стороны равны.<br />
+                    <strong>2. </strong>Противоположные углы равны.<br />
+                    <strong>3. </strong>Диагонали точкой пересечения делятся пополам.<br />
+                  <strong>4. </strong>Симметричен относительно точки пересечения диагоналей.
+</p></td>
+                <td><p><img src="card01-1.png" width="154" height="99" vspace="6" align="baseline" style="mix-blend-mode: multiply;" /><br /><img src="card01-2.png" width="125" height="74" style="mix-blend-mode: multiply;" /><br />
+                </p></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- КАРТОЧКА 2 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 2</span>
+          <h3 class="card-title">2. ПРИЗНАКИ ПАРАЛЛЕЛОГРАММА</h3>
+
+        Четыре признака параллелограмма в виде «Если в четырёхугольнике ..., то ...».        </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 2.<br />
+          Признаки параллелограмма
+          </span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td align="center"><p><strong>1.</strong> По равенству углов.<br />
+                    <img src="card-02-1.png" width="100" height="55" style="mix-blend-mode: multiply;" /><br />
+                  </p>
+                <p> <strong>2.</strong> По равенству сторон.<br />
+                <img src="card-02-2.png" width="100" height="55" style="mix-blend-mode: multiply;" />                </p></td>
+                <td align="center"><p><strong>3.</strong> По равенству  параллельных сторон.<br />
+                    <img src="card-02-3.png" width="100" height="47" style="mix-blend-mode: multiply;" /><br />
+                  </p>
+<p><strong>4.</strong> По диагоналям.<br />
+  <img src="card-02-4.png" style="mix-blend-mode: multiply;" width="100" height="54" /></p></td>
+              </tr>
+            </table>
+</div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<div class="cards-row">
+  
+  <!-- КАРТОЧКА 1 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 3</span>
+          <h3 class="card-title">3. УГОЛ МЕЖДУ БИССЕКТРИСАМИ ПАРАЛЛЕЛОГРАММА</h3>
+
+        Свойство биссектрисы угла параллелограмма. Свойства биссектрис соседних и противоположных углов. </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 3. <br />
+          Угол между биссектрисами параллелограмма</span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td><p><strong>1. </strong>Биссектриса параллелограмма отсекает 
+от него равнобедренный треугольник. </p></td>
+                <td><p><img src="card-03-1.png" width="100" height="51" style="mix-blend-mode: multiply;" /><br />
+                </p></td>
+              </tr>
+              <tr>
+                <td><strong>2.</strong> Биссектрисы соседних углов 
+ взаимно перпендикулярны. </td>
+                <td><img src="card-03-2.png" width="100" height="54" style="mix-blend-mode: multiply;" /></td>
+              </tr>
+              <tr>
+                <td><strong>3.</strong> Биссектрисы противоположных углов параллельны или лежат на одной прямой.</td>
+                <td><img src="card-03-3.png" width="100" height="48" style="mix-blend-mode: multiply;" /></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- КАРТОЧКА 2 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 4</span>
+          <h3 class="card-title">4. УГОЛ МЕЖДУ ВЫСОТАМИ ПАРАЛЛЕЛОГРАММА</h3>
+          Свойство высот параллелограмма, проведённых  из вершины тупого угла; из вершины острого угла. </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 4.<br />
+          Угол между высотами параллелограмма
+          </span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td align="left"><p><strong>1.</strong> Угол между высотами из вершины тупого угла равен острому углу параллелограмма.</p>
+                <p>&nbsp;</p></td>
+                <td align="center"><img src="card-04-1.png" width="100" height="51"  style="mix-blend-mode: multiply;"/></td>
+              </tr>
+              <tr>
+                <td align="left"><strong>2.</strong> Угол между высотами из вершины острого угла равен тупому углу параллелограмма.</td>
+                <td align="center"><img src="card-04-2.png" width="100" height="78"  style="mix-blend-mode: multiply;" /></td>
+              </tr>
+            </table>
+</div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<div class="cards-row">
+  
+  <!-- КАРТОЧКА 1 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 5</span>
+          <h3 class="card-title">5. ПРЯМОУГОЛЬНИК: ОПРЕДЕЛЕНИЕ И СВОЙСТВА</h3>
+          Определение прямоугольника.  Свойства диагоналей, описанной окружности  и её диаметра, симметрии. </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 5. <br />
+          Свойства прямоугольника</span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td><p><strong>Определение</strong>. Прямоугольник — это параллелограмм, у которого все углы прямые.</p>
+               <center> <strong>Свойства</strong></center></td>
+                <td><img src="card-05-1.png" width="100" height="54" style="mix-blend-mode: multiply;" />
+              </td>
+              </tr>
+            </table>
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td align="center" valign="top"><p><strong>1.</strong> Диагонали равны.</p>
+                <p align="center"><img src="card-05-2.png" width="100" height="55" style="mix-blend-mode: multiply;" /></p></td>
+                <td align="center"><p><strong>2.</strong> Можно описать окружность  (R = AC= BD).<br />
+                <img src="card-05-3.png" width="100" height="88" style="mix-blend-mode: multiply;" /></p></td>
+                <td align="center" valign="top"><p><strong>3.</strong> Имеет две оси симметрии.</p>
+                <p align="center"><img src="card-05-4.png" width="100" height="56" style="mix-blend-mode: multiply;" /></p></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- КАРТОЧКА 2 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 6</span>
+          <h3 class="card-title">6. ПРИЗНАКИ ПРЯМОУГОЛЬНИКА</h3>
+          Признаки прямоугольника в виде  «Если в четырёхугольнике ..., то ...»  и «Если в параллелограмме ..., то ...». </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 6.<br />
+Признаки прямоугольника</span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td><p><strong>1.</strong> Если три угла<strong> четырёхугольника </strong>прямые,  то этот четырёхугольник является прямоугольником.</p>
+                  <p> <strong>2. </strong>Если один угол <strong>параллелограмма</strong> прямой,  то этот параллелограмм является прямоугольником.</p>
+                  <p> <strong>3.</strong> Если диагонали <strong>параллелограмма</strong> равны,  то этот параллелограмм является прямоугольником.</p>
+                  <p> <strong>4.</strong> Если около <strong>параллелограмма</strong> можно описать окружность,  то этот параллелограмм является прямоугольником.</p></td>
+                <td align="center"><img src="card-05-2.png" width="100" height="55" style="mix-blend-mode: multiply;" /><br />
+                <img src="card-05-3.png" width="100" height="88" style="mix-blend-mode: multiply;" /></td>
+              </tr>
+            </table>
+</div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<div class="cards-row">
+  
+  <!-- КАРТОЧКА 1 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 5</span>
+          <h3 class="card-title">7. РОМБ: ОПРЕДЕЛЕНИЕ И СВОЙСТВА</h3>
+          Определение ромба.  Свойства диагоналей и высот ромба. Свойство вписанной окружности и её диаметра. </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 7. <br />
+          Ромб: определение и свойства</span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td colspan="2" valign="middle"><p><strong>Определение</strong>. Ромб — это параллелограмм, у которого равны все стороны. </p>
+               <center><strong>Свойства</strong></center></td>
+              </tr>
+              <tr>
+                <td width="55%" align="left" valign="top"><strong>1. </strong>Диагонали взаимно перпендикулярны <br />
+                и делят углы ромба пополам.<br /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="card-07-2.png" width="110" height="57" style="mix-blend-mode: multiply;" /></td>
+                <td width="45%" align="left" valign="top"><strong>2.</strong> В ромб можно вписать окружность.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="card-07-3.png" width="110" height="59" style="mix-blend-mode: multiply;" /><br /></td>
+              </tr>
+              <tr>
+                <td width="55%" align="left" valign="top"><strong>3.</strong> Диагонали  — оси  симметрии ромба.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="card-07-4.png" width="110" height="56" style="mix-blend-mode: multiply;" /></td>
+                <td width="45%" align="left" valign="top"><nobr></nobr><strong>4.</strong> Все высоты ромба равны.<br />
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="card-07-1.png" width="110" height="55" style="mix-blend-mode: multiply;" /></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- КАРТОЧКА 2 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 6</span>
+          <h3 class="card-title">8. ПРИЗНАКИ РОМБА</h3>
+          Признаки ромба в виде  «Если в четырёхугольнике ..., то ...»  и «Если в параллелограмме ..., то ...». </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 6.<br />
+Признаки ромба</span>
+          <div class="card-text">
+            <p><strong>1.</strong> Если все стороны <strong>четырёхугольника</strong> равны, 
+            то данный четырёхугольник является ромбом. </p>
+            <p><strong>2.</strong> Если диагонали <strong>параллелограмма</strong> перпендикулярны, 
+            то данный параллелограмм является ромбом. </p>
+<p><strong>3.</strong> Если две смежные стороны <strong>параллелограмма</strong> равны, 
+  то данный параллелограмм является ромбом. </p>
+            <p><strong>4.</strong> Если диагонали <strong>параллелограмма</strong> являются биссектрисами его углов, то данный параллелограмм является ромбом. </p>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<div class="cards-row">
+  
+  <!-- КАРТОЧКА 1 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 9</span>
+          <h3 class="card-title">9. КВАДРАТ: ОПРЕДЕЛЕНИЕ И СВОЙСТВА </h3>
+         Определение квадрата. 
+Свойства его диагоналей, симметрии, 
+вписанной и описанной окружностей и их диаметров.
+	</div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 9. <br />
+          Квадрат: определение и свойства</span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td width="100%" valign="middle"><p><strong><img src="card-09-1.png" width="90" height="91" align="left" style="mix-blend-mode: multiply;" />Определение</strong>. Прямоугольник, у которого все стороны равны (или ромб, у которого все углы прямые).</p>
+                <p><strong>Свойства</strong>. Все свойства ромба и прямоугольника. </p>
+               <img src="card-09-2.png" width="92" height="93" align="right" style="mix-blend-mode: multiply;" /> <p><strong>Особое свойство 1. </strong>Точка пересечения диагоналей — центр вписанной и описанной окружностей. Диаметр вписанной окружности равен стороне квадрата, диаметр описанной окружности равен диагонали квадрата. </p>
+                <p><strong>Особое свойство 2. </strong>Квадрат переходит в себя при повороте на угол 90° вокруг его центра (точки пересечения диагоналей). </p></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- КАРТОЧКА 2 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 10</span>
+          <h3 class="card-title">10. ПРИЗНАКИ КВАДРАТА</h3>
+          Признаки квадрата вида 
+«Если в прямоугольнике ..., то ...» 
+и «Если в ромбе ..., то ...». Не менее 2 признаков в каждом случае.</div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 10.<br />
+          <strong>Признаки квадрата</strong></span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td><strong>Если в прямоугольнике ...</strong></td>
+                <td><strong>Если в ромбе...</strong></td>
+              </tr>
+              <tr>
+                <td valign="top"><p><strong>1.</strong> ... две смежные стороны равны,  то это квадрат.</p>
+                <p><strong>2. </strong>... диагонали взаимно перпендикулярны,  то это квадрат.</p>
+                <p><strong>3. </strong>... диагональ является биссектрисой его угла, то это квадрат. </p></td>
+                <td valign="top"><p><strong>1.</strong> ... есть прямой угол, то это квадрат.</p>
+                  <strong>2.</strong> ... диагонали равны, то это квадрат</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+    </div>
+<div class="cards-row">
+  
+  <!-- КАРТОЧКА 1 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 11</span>
+          <h3 class="card-title">11. ТРАПЕЦИЯ: ОПРЕДЕЛЕНИЕ И СВОЙСТВА</h3>
+          Определение трапеции. 
+Свойства углов при боковой стороне, их биссектрис 
+и высот трапеции.
+</div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 11. <br />
+          Трапеция: определение и свойства</span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td width="60%" valign="middle"><p><strong>Определение</strong>. Четырёхугольник, у которого две стороны параллельны, а две другие нет.</p>
+              <center><strong>Свойства</strong></center></td>
+                <td width="40%" valign="middle"><img src="card-11-1.png" width="147" height="102"  style="mix-blend-mode: multiply;" /></td>
+              </tr>
+              <tr>
+                <td align="left" valign="top"><p><strong>1. </strong>Сумма углов при боковой стороне равна 180°. </p>
+                  <p> <strong>2. </strong>Биссектрисы углов при боковой стороне взаимно перпендикулярны и пересекаются на средней линии трапеции.</p></td>
+                <td align="left" valign="middle"><img src="card-11-3.png" width="110" height="74" style="mix-blend-mode: multiply;" /></td>
+              </tr>
+              <tr>
+                <td align="left" valign="top"><strong>3.</strong> Все высоты трапеции равны.</td>
+                <td align="left" valign="top"><img src="card-11-2.png" width="123" height="75" style="mix-blend-mode: multiply;" /></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- КАРТОЧКА 2 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 12</span>
+          <h3 class="card-title">12. РАВНОБОКАЯ ТРАПЕЦИЯ</h3>
+          Определение равнобокой трапеции. 
+Свойства её диагоналей, углов и симметрии.
+</div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 12.<br /> 
+          Равнобокая трапеция</span>
+          <div class="card-text">
+            <p><strong>Определение.</strong> Трапеция, у которой боковые стороны равны. </p>
+            <center><strong>Свойства</strong></center>
+<table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td width="70%"><strong>1.</strong> Углы при основаниях равны.</td>
+                <td width="30%"><strong><img src="card-12-1.png" width="118" height="85" align="left" style="mix-blend-mode: multiply;" /></strong></td>
+              </tr>
+              <tr>
+                <td width="70%" align="left"><strong>2. </strong>Диагонали равны. </td>
+                <td width="30%" align="center"><strong><img src="card-12-2.png" width="110" height="80" align="left" style="mix-blend-mode: multiply;" /></strong></td>
+              </tr>
+              <tr>
+                <td width="70%" align="left"><strong>3.</strong> Имеет ось симметрии (серединный перпендикуляр  к основаниям). </td>
+                <td width="30%" align="center"><strong><img src="card-12-3.png" width="122" height="81" align="left" style="mix-blend-mode: multiply;" /></strong></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<div class="cards-row">
+  
+  <!-- КАРТОЧКА 1 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 13</span>
+          <h3 class="card-title">13. ПРИЗНАКИ РАВНОБОКОЙ ТРАПЕЦИИ</h3>
+          Признаки равнобокой трапеции вида  «Если в трапеции ..., то ...»  (по углам и по диагоналям).  </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 13. <br />
+          Признаки равнобокой трапеции</span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">           
+              <tr>
+                <td align="center" valign="middle"><strong>1. </strong>По равенству углов  при основании. </td>
+                <td align="center" valign="top"><img src="card-13-1.png" width="125" height="87" style="mix-blend-mode: multiply;" /><br /></td>
+              </tr>
+              <tr>
+                <td align="center" valign="middle"><strong>2.</strong> По равенству диагоналей.</td>
+                <td align="center" valign="top"><img src="card-13-2.png" width="134" height="96" style="mix-blend-mode: multiply; margin-top:6px;" /></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- КАРТОЧКА 2 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 14</span>
+          <h3 class="card-title">14. ДОПОЛНИТЕЛЬНЫЕ ПОСТРОЕНИЯ В ТРАПЕЦИИ</h3>
+          Четыре вида дополнительных построений в трапеции.
+</div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 14.<br /> 
+          Дополнительные построения в трапеции
+</span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td><strong>1. Две высоты → </strong>прямоугольник и 2 прямоугольных треугольника.</td>
+                <td><img src="card-14-1.png" width="105" height="65" style="mix-blend-mode: multiply; margin-top:6px;" /></td>
+              </tr>
+              <tr>
+                <td><strong>2. Параллель к боковой стороне → </strong>параллелограмм и треугольник. </td>
+                <td><img src="card-14-2.png" width="101" height="68" style="mix-blend-mode: multiply; margin-top:6px;" /></td>
+              </tr>
+              <tr>
+                <td><strong>3. Продление боковых сторон до пересечения → </strong>два треугольника с углами, равными углам при большем основании трапеции. </td>
+                <td><img src="card-14-3.png" width="106" height="100" style="mix-blend-mode: multiply; margin-top:6px;" /></td>
+              </tr>
+              <tr>
+                <td><strong>4. Параллель к диагонали → </strong>параллелограмм  и треугольник, к нижнему основанию добавляется отрезок, равный верхнему основанию трапеции.</td>
+                <td><img src="card-14-4.png" width="136" height="65" style="mix-blend-mode: multiply; margin-top:6px;" /></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<div class="cards-row">
+  
+  <!-- КАРТОЧКА 1 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 15</span>
+          <h3 class="card-title">15.  СРЕДНЯЯ ЛИНИЯ ТРЕУГОЛЬНИКА</h3>
+          Определение средней линии треугольника. 
+Свойство и признаки средней линии.
+ </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 15. <br />
+          Средняя линия треугольника</span>
+          <div class="card-text">
+           <table border="0" cellspacing="0" cellpadding="1">
+  <tr>
+    <td><p><strong> <img src="card-15-1.png" width="106" height="94" align="left" style="mix-blend-mode: multiply;" /></strong></p>
+      <p><strong>Определение</strong>.  Отрезок, соединяющий середины двух сторон треугольника.</p></td>
+  </tr>
+  <tr>
+    <td><strong>Свойство</strong>. Средняя линия треугольника параллельна третьей стороне и равна её   половине. <center><img src="card-15-2.png" width="117" height="104" style="margin-bottom:10px; mix-blend-mode: multiply;" />&nbsp;&nbsp;&nbsp;<img src="card-15-3.png" width="146" height="136" style="mix-blend-mode: multiply;" /></center></td>
+  </tr>
+</table>
+
+            
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- КАРТОЧКА 2 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 16</span>
+          <h3 class="card-title">16. СРЕДНЯЯ ЛИНИЯ ТРАПЕЦИИ	</h3>
+          Определение средней линии трапеции. 
+Свойство средней линии трапеции.
+</div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 16.<br /> 
+          Средняя линия трапеции
+</span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td><strong><img src="card-16-1.png" width="111" height="92" align="left" style="mix-blend-mode: multiply;" />Определение</strong>. Отрезок, соединяющий середины боковых сторон трапеции.</td>
+              </tr>
+              <tr>
+                <td><p><strong>Свойство</strong>. Средняя линия трапеции параллельна основаниям  и равна их полусумме. </p>
+                  <span style="text-align: center"></span>
+                <center><img src="card-16-2.png" width="125" height="123" style="margin-bottom:10px; mix-blend-mode: multiply;" /></center></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<div class="cards-row">
+  
+  <!-- КАРТОЧКА 1 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 17</span>
+          <h3 class="card-title">17. ПРИЗНАКИ СРЕДНЕЙ ЛИНИИ ТРЕУГОЛЬНИКА	</h3>
+          Два признака средней линии треугольника. </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 17. <br />
+         Признаки средней линии треугольника</span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td colspan="2" valign="middle">&nbsp;</td>
+              </tr>
+              <tr>
+                <td align="left" valign="middle"><strong>1.</strong> Отрезок с концами на сторонах треугольника, параллельный третьей стороне и равный её половине.<br /></td>
+                <td align="center" valign="top"><img src="card-17-1.png" width="145" height="125" style="mix-blend-mode: multiply;" /><br /></td>
+              </tr>
+              <tr>
+                <td valign="middle"><strong>2.</strong> Отрезок с концами на двух сторонах треугольника проходит через середину одной из них и параллелен третьей стороне.<br /></td>
+                <td align="center" valign="top"><img src="card-17-2.png" width="126" height="101" style="mix-blend-mode: multiply;" /><nobr></nobr></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- КАРТОЧКА 2 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 18</span>
+          <h3 class="card-title">18. ТЕОРЕМА ФАЛЕСА </h3>
+          Теорема Фалеса. Обратная теорема Фалеса.</div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 18.<br />
+          Теорема Фалеса</span>
+          <div class="card-text">
+                       <table border="0" cellspacing="0" cellpadding="1">
+              <tr>
+                <td><strong>Теорема Фалеса</strong>. Если параллельные прямые пересекают стороны угла и на одной его стороне лежат равные отрезки, то равны соответствующие им отрезки и на другой стороне угла.</td>
+                <td><img src="card-18-1.png" width="181" height="118" style="mix-blend-mode: multiply;" /></td>
+              </tr>
+              <tr>
+                <td><strong>Обратная теорема.</strong> Если прямые, пересекающие стороны угла, отсекают на обеих сторонах равные отрезки, начиная от вершины, то эти прямые параллельны.</td>
+                <td><img src="card-18-2.png" width="174" height="113" style="mix-blend-mode: multiply;" /></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<div class="cards-row">
+  
+  <!-- КАРТОЧКА 1 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 19</span>
+          <h3 class="card-title">19. ТЕОРЕМА О ПРОПОРЦИОНАЛЬНЫХ ОТРЕЗКАХ</h3>
+          Теорема о пропорциональных отрезках  и обратная ей. </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 19. <br />
+          Теорема о пропорциональных отрезках  и обратная </span>
+          <div class="card-text">
+            <table border="0" cellspacing="0" cellpadding="1">
+            
+              <tr>
+                <td width="55%" align="left" valign="middle"><strong>Теорема о пропорциональных отрезках. </strong>Если параллельные прямые пересекают стороны угла, то отрезки между ними на каждой его стороне относятся одинаково.<br /></td>
+                <td width="45%" align="center" valign="top"><img src="card-19-1.png" width="146" height="116" style="mix-blend-mode: multiply;" /><br /></td>
+              </tr>
+              <tr>
+                <td width="55%" align="left" valign="middle"><strong>Обратная теорема.</strong> Если прямые, пересекающие стороны угла, отсекают на них пропорциональные отрезки, начиная от вершины, то эти прямые параллельны.<br /></td>
+                <td width="45%" align="center" valign="top"><nobr></nobr><img src="card-19-2.png" width="128" height="127" style="mix-blend-mode: multiply;" /></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- КАРТОЧКА 2 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 20</span>
+          <h3 class="card-title">20. СВОЙСТВО МЕДИАН ТРЕУГОЛЬНИКА</h3>
+          Теорема о точке пересечения медиан треугольника.</div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 20.<br /> 
+          Свойство медиан треугольника
+</span>
+          <div class="card-text">
+            <p><strong>Теорема. </strong>Медианы треугольника пересекаются в одной точке, которая делит каждую медиану в отношении 2 : 1, считая от вершины.</p>
+            <center><img src="card-20-1.png" width="175" height="144" style="mix-blend-mode: multiply;" /></center>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<div class="cards-row">
+  
+  <!-- КАРТОЧКА 1 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 21</span>
+          <h3 class="card-title">21. ТЕОРЕМА ВАРИНЬОНА И ЕЁ ЧАСТНЫЕ СЛУЧАИ</h3>
+          Теорема Вариньона.  Вид четырёхугольника для параллелограмма, ромба, прямоугольника, квадрата и равнобокой трапеции. </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 21. <br />
+          Параллелограмм Вариньона</span>
+          <div class="card-text">
+            <p><strong><img src="card-21-1.png" width="141" height="130" align="right" style="mix-blend-mode: multiply;" />Теорема.</strong> Середины сторон произвольного четырёхугольника являются вершинами параллелограмма.
+            </p>
+            <p><strong>Частные случаи</strong> <br />
+            (зависят от диагоналей AC и BD): </p>
+            <p>• Параллелограмм общего вида   → параллелограмм <br />
+            • Ромб  →  прямоугольник <br />
+            • Прямоугольник   →  ромб <br />
+            • Квадрат →  квадрат <br />
+            • Равнобокая трапеция  →  ромб </p>
+</div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- КАРТОЧКА 2 -->
+  <div class="flashcard" onclick="this.classList.toggle('is-flipped')">
+    <div class="flashcard-inner">
+      
+      <!-- Лицевая сторона -->
+      <div class="card-face card-front">
+        <div>
+          <span class="card-badge badge-q">Вопрос • Карточка 22</span>
+          <h3 class="card-title">Задача на готовом чертеже</h3>
+          <center><img src="card-22-1.jpg" width="223" height="246" /></center>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы перевернуть</div>
+      </div>
+
+      <!-- Обратная сторона -->
+      <div class="card-face card-back">
+        <div>
+          <span class="card-badge badge-a">Ответ • Карточка 22.<br />
+          </span>
+          <div class="card-text">
+            <p><strong>x=5, y=6, z=7</strong> </p>
+          </div>
+        </div>
+        <div class="card-hint">👆 Нажмите, чтобы вернуться</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
